@@ -35,11 +35,7 @@ public class GlobalExceptionHandler {
         error.put("Error" ,ex.getMessage());
 
         return ResponseEntity.status(HttpStatus.NOT_FOUND).body(error);
-
     }
-
-
-
 
     
 }

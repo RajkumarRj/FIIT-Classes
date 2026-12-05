@@ -44,7 +44,7 @@ public class StudentService {
 
     public Student updateStudent(long id, Student student){
 
-       Student existingStudent =  repo.findById(id).orElse( null);
+       Student existingStudent =  repo.findById(id).orElseThrow( ()-> new StudentNotFoundException("Student id not found ") );
 
        existingStudent.setName(student.getName());
        existingStudent.setCourse(student.getCourse());
