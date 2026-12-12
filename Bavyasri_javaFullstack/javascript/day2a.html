@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Conditional statements</h1>
+
+
+    <script>
+        
+
+        // console.log("Conditional statements");
+
+        // if, if-else, nested if , if-else if , switch 
+
+        let age = 18
+        let voterId = false 
+
+        if(  age >= 18  &&  voterId  ){
+            console.log("Statement is true"); 
+        }else{
+            console.log("Statement is false");
+        }
+
+        let enrollment = false
+        let course = "agent"
+
+        // if( enrollment ){
+            
+        //     if(course === "Java"){
+        //         console.log("Java full stack course");
+                
+        //     }else{
+        //         console.log("no java course");
+                
+        //     }
+            
+        // }else{
+        //     console.log("no enrollment");
+            
+        // }
+
+
+
+
+        if(course == "java"){
+            console.log("java course");
+            
+        }else if(course == "python"){
+            console.log("python course");
+            
+        }else if(course == "c#"){
+            console.log("c# course");
+            
+        }else if(course == "javascript"){
+            console.log("Javascript course");
+            
+        }else{
+            console.log("no course found");
+        }
+
+
+        switch(course){
+            case "java":
+                console.log("java course");
+                break;
+            
+            case "python": 
+                console.log("python course");
+                break;
+
+            default: 
+                console.log("No course found");
+                break;
+                        
+        }
+
+
+
+        let price = 500
+        let quantity = 3
+
+
+        let result = price * quantity
+        console.log(result);
+        
+
+        let mark = 20
+
+
+        if(mark > 35){
+            console.log("Pass");
+            
+        }else {
+            console.log("Fail");
+            
+        }
+        
+
+
+
+      
+        
+
+    </script>
+
+
+
+</body>
+</html>
