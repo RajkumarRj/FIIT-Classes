@@ -26,10 +26,6 @@ import jakarta.validation.Valid;
 @RequestMapping("/api/v1")
 public class StudentController {
 
-   
-    
-
-    
 
     private StudentService service;
 
