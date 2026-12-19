@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops</title>
+</head>
+<body>
+
+    <h1>Loops</h1>
+    <button onclick="greeting()"  >Click me </button>
+    <iframe width="560" height="315" src="https://app.heygen.com/embeds/76285831300d4aefa0719c60e6a4088b" title="Check out a new AI Video I just made!" frameborder="0" allow="encrypted-media; fullscreen;" allowfullscreen></iframe>
+
+    <iframe width="560" height="315" src="https://app.heygen.com/embeds/447b5ea8507b4bb288a9be2970691cae" title="&quot;நம்ம எல்லாருமே ChatGPT, Gemini மாதிரியான AI tools use பண்ணிட்டு இருக்கோம். But…" frameborder="0" allow="encrypted-media; fullscreen;" allowfullscreen></iframe>
+    <script>
+
+
+        function greeting(){
+            alert("welcome to my website")
+        }
+
+
+        console.log("loops");
+
+
+        // loops -> for , while, do-while 
+        // when you know the iteration count 
+
+        // for(let i=1; i<= 10; i++ ){
+
+        //     if(i % 2 != 0){
+
+        //         console.log(i); 
+        //     }
+        // }
+
+        // let j = 10;
+
+
+        // while(j >= 1){
+        //     console.log(j);
+        
+        //     // j--;
+        //     //  j-= 2
+        //      j = j - 2;
+        // }
+
+        // let k = 1;
+
+
+        // do{
+        //     console.log(k);
+            
+        //     k++;
+        // }while(k<=10);
+
+        // functions 
+        // reusable block of code 
+
+       
+
+
+        function greet(){
+
+            console.log("Gokul");
+            console.log("Bavyasri");
+            
+        }
+
+        // funciton calling 
+
+        greet()
+
+
+        
+        function add(a, b){ // parameters
+            let result = a +b;
+
+           return result;
+            
+            
+        }
+
+
+        let res =  add(100, 200); // arguments
+
+        console.log(res);
+
+
+        let res1 = add(500, 300)
+
+        console.log(res1);
+
+
+
+        // function expression 
+
+        // grave ascent 
+        let  dis =  function (name){
+            console.log(`Welcome ${name}`);
+            console.log("welcome", name);
+            
+            
+        }
+
+        dis("Ganesh")
+
+        // display("Ganesh")
+
+
+        // arrow function 
+
+        let ply =  () => {
+            console.log("Playing");
+            
+        }
+        ply()
+
+        // play()
+        
+        let course = (name)=>{
+            console.log("course ", name);
+            
+        }
+
+        course("java")
+
+
+        function google(name = "GUest"){
+            console.log("Welcome to google ", name);
+            
+        }
+        
+
+        google("Gokul")
+
+        google("Bavyasri")
+
+
+        // rest parameter 
+
+
+        function factorial(...numbers){
+
+            console.log(numbers);
+            
+        }
+
+
+        factorial(10,20,30,40,50,60,70);
+
+        // IIFE -> immediately invoked function expression 
+
+        
+
+        ( function welcome(){
+            console.log("Welcome to javascript course");
+            
+        })();
+        
+        
+
+
+
+
+
+
+
+
+
+        
+    </script>
+
+
+    
+</body>
+</html>

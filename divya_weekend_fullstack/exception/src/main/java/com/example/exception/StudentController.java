@@ -37,13 +37,18 @@ public class StudentController {
 
     @GetMapping("/test")
     public String test(){
-    
-              int a = 10;
+        
+        try{
+
+             int a = 10;
               int b = 0;
 
              int result = a /b;
-
-
+        }catch(){
+            return "Error occured";
+        }
+    
+            
            return "Result: "+ result;
          
     }
