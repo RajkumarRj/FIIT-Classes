@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM</title>
+  </head>
+  <body>
+    <h1 id="contentValue"></h1>
+
+    <button id="btn">Add</button>
+
+    <button id="dbtn">Sub</button>
+
+    <button id="reset">Reset</button>
+
+    <script>
+      const btn = document.getElementById("btn");
+      const bbtn = document.getElementById("dbtn");
+      const reset = document.getElementById("reset");
+
+      const counterValue = document.getElementById("contentValue");
+
+      let count = 0;
+
+      function displayValue() {
+        counterValue.textContent = count;
+      
+
+        if(count > 0){
+            counterValue.style.color  = "green";
+        }else if (count < 0){
+            counterValue.style.color = "red"
+        }else{
+            counterValue.style.color = ""
+        }
+
+
+      }
+
+      btn.addEventListener("click", () => {
+        count++;
+        displayValue();
+      });
+
+      bbtn.addEventListener("click", () => {
+        count--;
+        displayValue();
+
+      });
+
+      reset.addEventListener("click", () => {
+        count = 0;
+        counterValue.textContent = count;
+      });
+
+      // const title = document.getElementById("fiit");
+
+      // title.textContent = "FIIT"
+
+      // title.style.color = "Yellow"
+      // title.style.backgroundColor = "blue"
+
+      // title.classList.add("title")
+
+      // console.log(title.textContent);
+    </script>
+  </body>
+</html>
