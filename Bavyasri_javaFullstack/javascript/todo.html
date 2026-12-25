@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO</title>
+</head>
+<body>
+    <h1>TODO</h1>
+    
+    <button onclick="addElementToDom()">Add</button>
+
+    <ul id="container">
+
+    </ul>
+
+
+    <script>
+        const container = document.getElementById("container");
+
+
+        function addElementToDom(){
+           
+            const nameValue = prompt("Enter your name");
+
+            const newElement = document.createElement("li")
+            newElement.textContent = nameValue; 
+
+            console.log(newElement);
+            
+            container.appendChild(newElement)
+        }
+
+
+        let marks = [10,2,3,4,5,6,7,8,9];
+
+
+        // marks.push(100)
+        // marks.pop()
+
+        // marks.unshift(1000)
+
+        // marks.shift()
+
+
+        for(let i=0; i<marks.length; i++){
+
+            console.log(marks[i]);
+            
+        }
+        
+
+        // map, filter, reduce 
+
+
+        let transformed = marks.map((ele)=> ele*2 )
+        
+        console.log(transformed);
+        
+    
+        let evenNumber = marks.filter((ele)=> ele % 2 == 0)
+        
+        console.log(evenNumber);
+        
+
+        let resultt = marks.reduce((prev, ele)=> prev + ele , 100 )
+
+        console.log(resultt);
+        
+
+        // console.log("TODO");
+
+    //    const result =  confirm("Are you sure you want delete this file")
+        
+    //    console.log(result);
+
+
+    //    if(result){
+    //     alert("file deleted successfully")
+    //    }else{
+    //     console.log("Your file is safe");
+        
+    //    }
+
+
+    // const ageValue =parseInt(prompt("Enter your age"));
+
+    // console.log(typeof ageValue);
+    
+
+    // console.log(ageValue + 10);
+
+
+
+
+    
+
+
+
+       
+    </script>
+    
+</body>
+</html>

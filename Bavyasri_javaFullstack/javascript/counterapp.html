@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>counter app</title>
+</head>
+<body>
+
+    <h1>Counter app</h1>
+    <h1 id="content">0</h1>
+
+    <button id="add">Add</button>
+    <button id="sub">Sub</button>
+    <button id="reset">Reset</button>
+
+    <script>
+
+        const content =  document.getElementById("content")
+        const addbtn = document.getElementById("add")
+        const subbtn = document.getElementById("sub")
+        const resetbtn = document.getElementById("reset")
+
+        let count = 0 ;
+
+        function displayValue(){
+
+        content.textContent = count;
+
+        if(count > 0){
+            content.style.color = "blue"
+        }else if(count < 0){
+            content.style.color = "red"
+        }else{
+            content.style.color = ""
+        }
+
+        }
+
+
+
+        addbtn.addEventListener("click", ()=>{
+        count++;
+        displayValue()
+        })
+
+        subbtn.addEventListener("click", ()=>{
+        count--;
+        displayValue()
+        })
+
+
+        resetbtn.addEventListener("click", ()=>{
+        count = 0;
+        displayValue()
+        })
+
+
+
+
+        
+        
+        
+        
+    </script>
+    
+</body>
+</html>
