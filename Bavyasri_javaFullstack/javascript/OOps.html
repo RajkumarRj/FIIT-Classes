@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OOPS</title>
+</head>
+<body>
+    
+    <h1>OOPS</h1>
+
+    <p>
+        Object oriented programming  
+    </p>
+
+    <script>
+
+        // class, objects
+
+        // variables and functions 
+
+       
+        // class Student{
+
+        //     constructor(name, regno, college, department){
+        //         this.name =name;
+        //         this.regno = regno;
+        //         this.college = college;
+        //         this.department = department;
+        //     }
+        // }
+
+
+        // let stud1 = new Student("Priya", 123, "DKM", "zoology");
+
+
+        // console.log(stud1.name, stud1.regno, stud1.college, stud1.department);
+
+
+        // let stud2 = new Student("Gokul", 345, "Muthurangam", "CSE")
+
+        // console.log(stud2.name, stud2.regno, stud2.college, stud2.department);
+
+
+
+        // // four pillars of oops 
+
+        // // inheritance
+        // // encapsulation (binding of variable with methods)
+        // // polymorphism (many, forms)
+        // // abstraction
+
+
+        // class Parent{
+        //     salary = 50000
+
+        //     expenditure(){
+        //         console.log(10000);
+                
+        //     }
+        // }
+
+
+
+        // class Child extends Parent {
+          
+
+        // }
+
+        // let ch = new Child();
+
+        // console.log(ch.salary);
+
+        // ch.expenditure()
+
+
+
+
+        // class Grand{
+
+        // }
+
+        // class Parentt extends Grand{
+
+        // }
+
+       
+
+
+        class Bank{
+            
+            #balance;
+
+            constructor(intitialBalance){
+                this.#balance = intitialBalance
+            }
+
+
+            getBalance(){
+                console.log(this.#balance);
+                
+            }
+
+            deposit(balance){
+
+                this.#balance += balance
+            }
+        }
+
+
+        let b1 = new Bank(10000)
+
+        b1.deposit(5000)
+
+        b1.getBalance()
+        
+
+
+       class Payment{
+
+        pay(){
+            console.log("Payment paid successfully");
+            
+        }
+       }
+
+
+       class UPI extends Payment{
+
+        pay(){
+            console.log("Payment paid using upi");
+            
+        }
+
+       }
+
+
+       class COD extends Payment{
+
+       }
+
+
+       let upi = new UPI();
+
+       upi.pay();
+        
+        
+
+
+        
+
+
+        
+    </script>
+</body>
+</html>
