@@ -1,37 +1,17 @@
-import Sunil from "./Sunil";
+import Child from "./Child";
+import Render from "./Render";
 
 function App() {
   return (
-    <div>
-      {/* jsx  */}
+    <>
+      <h1>Hello, sunil</h1>
 
-      <h1>Hello , Sunil</h1>
+      {/* <Child  name = "Sunil"/> */}
 
-      <Sunil name="sunil" age={20} />
+      <Render/>
 
-      {/* props  */}
-
-      <Sunil name="Fiit" age={40} />
-      <Sunil name="academy " age={24} />
-
-      <Sunil name="python" age={43} />
-
-      <Sunil name="python" age={43} />
-      <Sunil name="python" age={43} />
-      <Sunil name="python" age={43} />
-      <Sunil name="python" age={43} />
-      <Sunil name="python" age={43} />
-      <Sunil name="python" age={43} />
-    </div>
+    </>
   );
 }
 
 export default App;
-
-
-
-
-
-
-
-
