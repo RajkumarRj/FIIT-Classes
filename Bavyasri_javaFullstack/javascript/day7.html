@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM events</title>
+  </head>
+  <body>
+    <h1>Event loop</h1>
+
+    <script>
+      function withdrawMoney(amt, bal) {
+        return new Promise((resolve, reject) => {
+          if (amt <= bal) {
+            resolve("Amount withdrawn");
+          } else {
+            reject("NO sufficient balance");
+          }
+        });
+      }
+
+    //   withdrawMoney(50000, 10000)
+    //     .then((msg) => console.log(msg))
+    //     .catch((msg) => console.log(msg))
+    //     .finally(()=>console.log("Thank you for using ATM"))
+
+    async function displayAmount(){
+
+        try{
+
+            let result = await withdrawMoney(50000, 10000)
+            console.log(result);
+             
+        }catch(err){
+            console.log(err);
+        }
+    }
+
+    displayAmount();
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+      function checkResult(marks) {
+        return new Promise((resolve, reject) => {
+          setTimeout(() => {
+            if (marks >= 35) {
+              resolve("Pass");
+            } else {
+              reject("Fail");
+            }
+          }, 5000);
+        });
+      }
+
+      checkResult(5)
+        .then((msg) => {
+          console.log(msg);
+        })
+        .catch((msg) => {
+          console.log(msg);
+        });
+
+      Promise.resolve(5)
+        .then((num) => num * 2)
+        .then((num) => num + 10)
+        .then((num) => console.log(num));
+
+      // function greet(name, cb){
+
+      //     console.log("Welcome", name);
+      //     cb()
+
+      // }
+
+      // function display(){
+      //     console.log("Hello welcome to fiit");
+
+      // }
+
+      // greet("Karthi" , display)
+
+      // function project(){
+      //     console.log("Project assigned");
+
+      // }
+
+      // function registerStudent(name, tbb){
+
+      //     console.log("Student regsitred", name);
+
+      //     tbb(project)
+      // }
+
+      // function trainerassign(project){
+      //     console.log("trainer assigned");
+
+      //     project()
+
+      // }
+
+      // registerStudent("Gokul", trainerassign)
+
+      // promise
+
+      //   let studentRegister = new Promise((resolve, reject) => {
+      //     let paymentSucces = false;
+
+      //     if (paymentSucces) {
+      //       resolve("Student registered");
+      //     } else {
+      //       reject("Student not registered");
+      //     }
+      //   });
+
+      //   studentRegister
+      //     .then((msg) => {
+      //       console.log(msg);
+      //     })
+      //     .catch((err) => {
+      //       console.log(err);
+      //     });
+
+      // console.log("Event loop");
+
+      // // web api
+
+      // setTimeout(()=>{
+      //     console.log("Timeout function");
+
+      // } , 5000 )
+
+      // const timer = setInterval(()=>{
+      //     console.log("interval");
+
+      // }, 1000)
+
+      // setTimeout(()=>{
+
+      //   clearInterval(timer);
+
+      // }, 10000)
+
+      // console.log("Fiit");
+
+      // console.log("Academy");
+    </script>
+  </body>
+</html>
