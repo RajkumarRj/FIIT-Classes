@@ -29,57 +29,57 @@
 # # if age < 18:
 # #     raise AgeNotSatisfied("Error occured age is less than ")
 
-# import random
+import random
 
-# for i in range(5):
-#     # print(random.randint(5,10))
-#     print(random.random() * 10 )
-
-
-# colors = ["red", "blue", "green", "black"]
+for i in range(5):
+    print(random.randint(5,10))
+    print(random.random() * 10 )
 
 
-# print(random.choice(colors))
-
-# cards = [1,2,3,4,5]
-# random.shuffle(cards)
-# print(cards)
+colors = ["red", "blue", "green", "black"]
 
 
-# otp = random.randint(100000,999999)
-# print("OTP:",otp)
+print(random.choice(colors))
+
+cards = [1,2,3,4,5]
+random.shuffle(cards)
+print(cards)
 
 
-import sqlite3
-
-connection = sqlite3.connect("example.db")
-
-cursor = connection.cursor()
+otp = random.randint(100000,999999)
+print("OTP:",otp)
 
 
-cursor.execute(""" 
-    CREATE TABLE IF NOT EXISTS students(
-        id INTEGER PRIMARY KEY  ,
-        name TEXT,
-        course TEXT
-    )
-  """)
+# import sqlite3
+
+# connection = sqlite3.connect("example.db")
+
+# cursor = connection.cursor()
 
 
-cursor.execute("""
+# cursor.execute(""" 
+#     CREATE TABLE IF NOT EXISTS students(
+#         id INTEGER PRIMARY KEY  ,
+#         name TEXT,
+#         course TEXT
+#     )
+#   """)
 
-    INSERT INTO students(id, name, course) VALUES(1,"JAGATH","PYTHON")
+
+# cursor.execute("""
+
+#     INSERT INTO students(id, name, course) VALUES(1,"JAGATH","PYTHON")
     
-""")
+# """)
 
-connection.commit()
+# connection.commit()
 
 
-cursor.execute("""
-    SELECT * FROM students
-""")
+# cursor.execute("""
+#     SELECT * FROM students
+# """)
 
-rows = cursor.fetchall()
+# rows = cursor.fetchall()
 
-for row in rows:
-    print(row)
+# for row in rows:
+#     print(row)
