@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+<body>
+
+    <h1>Functions</h1>
+
+
+    <script>
+
+        // function 
+        function greet(name, age, college){ // parameter
+
+        console.log("hello" , name);
+        console.log("Hello javascript", age, college);
+
+        };
+
+        // argument and parameter 
+       
+        greet("priya", 20, "DKM")
+
+
+        function add(a, b){
+
+            
+            let result = a+b;
+
+            return result;
+            
+        }
+
+
+        // 20
+
+        // console.log( add(10,10) )
+
+
+        let res = add(10,10);
+
+        console.log(res);
+
+
+        // function expression
+
+        // arrow function 
+        // let dis =  (a, b=20) =>  {
+
+        //     console.log("welcome" , a+b);
+            
+        // }
+
+
+        // dis(10 )
+
+
+        // default parameter 
+
+        // IIFE -> immediately invoked function expression 
+
+
+
+        (
+            function (){
+                console.log("IIEF");
+                
+            }
+        )()
+
+        // arrays -> collection of elements
+
+        let marks = [90 , 80, 70, 40  ];
+
+
+        //add
+        marks.push(100)
+        marks.push(67)
+
+        // pop 
+
+        // marks.pop()
+        // marks.pop()
+
+        marks.unshift(77)
+
+        marks.shift()
+        marks.shift()
+
+        // marks[0] = 100;
+
+
+        for(let i=0; i<marks.length; i++){
+
+            console.log(marks[i]);
+            
+        }
+        // console.log(marks[0]);
+        // console.log(marks[1]);
+        // console.log(marks[2]);
+        // console.log(marks[3]);
+
+
+
+        // map, filter, reduce 
+
+
+        let num = [1,2,3,4,5,6,7,8,9,10]
+
+
+       let evenNumber =  num.filter( (ele)=> ele % 2 == 0 )
+
+       console.log(evenNumber);
+       
+        // let transformed = num.map( (ele)=> ele + 2 )
+
+
+        // console.log(transformed);
+        
+
+        
+
+       
+
+
+
+        
+
+
+
+        
+        
+    </script>
+    
+</body>
+</html>
